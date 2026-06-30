@@ -1,0 +1,61 @@
+:root {
+  /* Текст */
+  --color-text-primary: #333333;
+  --color-text-secondary: #494949;
+  --color-text-muted: #868686;
+
+  /* Акцент (main/button, button/1) */
+  --color-accent: #03b2a5;
+  --color-accent-hover: #029288;
+  --color-accent-tint: rgba(3, 178, 165, 0.1);
+
+  /* Фон и рамки */
+  --color-background: #ffffff;
+  --color-border: #eff5fb;
+  --color-card-border: #eff5fb;
+  --color-card-shadow: rgba(51, 51, 51, 0.08);
+
+  --font-family: "Montserrat", "Arial", sans-serif;
+  --font-size-nav: 14px;
+  --font-size-button: 16px;
+
+  --container-width: 1440px;
+  --container-padding: 24px;
+
+  --header-height: 80px;
+  --transition-base: 0.3s ease;
+
+  /* Блог — теги */
+  --color-tag-border: #dedede;
+  --color-tag-active-bg: #ffe36b;
+  --color-tag-active-hover: #ffdf4e;
+  --color-tag-bg: #f3f7fe;
+
+  --font-size-title: 48px;
+  --font-size-card-title: 18px;
+  --font-size-card-text: 14px;
+  --font-size-tag: 14px;
+
+  --articles-gap: 24px;
+  --card-radius: 24px;
+
+  /* Статья */
+  --color-quote-bg: #f3f7fe;
+  --color-quote-border: #03b2a5;
+  --color-exercise-beige: #fff6f0;
+  --color-exercise-green: #e3f5f5;
+  --color-exercise-pink: #f7a698;
+
+  /* Сайдбар */
+  --color-sidebar-promo-bg: #e3f5f5;
+  --color-sidebar-gift-bg: #2963a3;
+
+  /* Футер (main/#2963A3) */
+  --color-footer-bg: #2963a3;
+  --color-footer-text: #ffffff;
+  --color-footer-text-muted: rgba(255, 255, 255, 0.7);
+  --color-footer-border: rgba(255, 255, 255, 0.2);
+
+  --sidebar-width: 360px;
+  --article-gap: 48px;
+}

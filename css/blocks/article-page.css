@@ -1,0 +1,38 @@
+.article-page {
+  padding-top: 24px;
+  padding-bottom: 80px;
+}
+
+.article-page__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--article-gap);
+  align-items: start;
+}
+
+.article-page__content {
+  min-width: 0;
+}
+
+.article-page__sidebar {
+  min-width: 0;
+}
+
+@media (min-width: 1140px) {
+  .article-page__layout {
+    grid-template-columns: minmax(0, 1fr) var(--sidebar-width);
+  }
+}
+
+@media (max-width: 1139px) {
+  .article-page__sidebar {
+    order: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .article-page {
+    padding-top: 16px;
+    padding-bottom: 48px;
+  }
+}

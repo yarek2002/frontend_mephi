@@ -1,0 +1,9 @@
+# Макеты и исходники из Figma — не нужны для работы сайта
+Youtalk - Blog/
+Youtalk-extracted/
+Youtalk - Blog.zip
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini

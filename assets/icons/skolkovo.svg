@@ -1,0 +1,9 @@
+<svg width="170" height="52" viewBox="0 0 170 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="0.5" y="0.5" width="79" height="51" rx="7.5" fill="#ffffff" stroke="#ffffff"/>
+  <rect x="12" y="10" width="32" height="32" rx="4" fill="#2963A3"/>
+  <text x="28" y="32" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="700">SK</text>
+  <ellipse cx="58" cy="26" rx="12" ry="4.5" stroke="#2963A3" stroke-width="1.5" fill="none"/>
+  <ellipse cx="58" cy="26" rx="12" ry="4.5" stroke="#2963A3" stroke-width="1.5" fill="none" transform="rotate(60 58 26)"/>
+  <ellipse cx="58" cy="26" rx="12" ry="4.5" stroke="#2963A3" stroke-width="1.5" fill="none" transform="rotate(120 58 26)"/>
+  <text x="96" y="33" fill="#ffffff" font-family="Montserrat, Arial, sans-serif" font-size="18" font-weight="700">Участник</text>
+</svg>

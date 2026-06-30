@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="YouTalk — блог о психологии и ментальном здоровье. Статьи о тревоге, самопомощи и работе с эмоциями.">
+    <title>YouTalk — Блог</title>
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="header__container container">
+        <a class="header__logo" href="./index.html" aria-label="YouTalk — на главную">
+          <img
+            class="header__logo-image"
+            src="./png/Frame.png"
+            alt="YouTalk"
+            width="51"
+            height="36"
+          >
+        </a>
+
+        <nav class="header__nav" id="header-nav" aria-label="Основная навигация">
+          <ul class="header__menu">
+            <li class="header__menu-item">
+              <a class="header__link" href="#">О нас</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__link" href="#">Тарифы</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__link" href="#">Для бизнеса</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__link" href="#">Психологам</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__link" href="#">Сертификат</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__link" href="#">
+                Материалы
+                <img
+                  class="header__link-icon"
+                  src="./assets/icons/chevron-down.svg"
+                  alt=""
+                  width="12"
+                  height="12"
+                >
+              </a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__link" href="#">FAQ</a>
+            </li>
+            <li class="header__menu-item">
+              <button class="header__button header__button--mobile" type="button">
+                Подобрать психолога
+              </button>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <button class="header__button" type="button">Подобрать психолога</button>
+
+          <button
+            class="header__burger"
+            type="button"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="header-nav"
+          >
+            <span class="visually-hidden">Открыть меню</span>
+            <span class="header__burger-line" aria-hidden="true"></span>
+            <span class="header__burger-line" aria-hidden="true"></span>
+            <span class="header__burger-line" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page__main">
+      <section class="articles" aria-labelledby="articles-title">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <ol class="breadcrumbs__list">
+              <li class="breadcrumbs__item">
+                <a class="breadcrumbs__link" href="#">Главная</a>
+              </li>
+              <li class="breadcrumbs__item" aria-current="page">Блог</li>
+            </ol>
+          </nav>
+
+          <header class="articles__header">
+            <h1 class="articles__title" id="articles-title">Блог</h1>
+          </header>
+
+          <nav class="articles__tags tags" aria-label="Фильтр статей по темам">
+            <ul class="tags__list">
+              <li class="tags__item-wrapper">
+                <button class="tags__item tags__item--active" type="button">👋 Все</button>
+              </li>
+              <li class="tags__item-wrapper">
+                <button class="tags__item" type="button">Самооценка и самопринятие</button>
+              </li>
+              <li class="tags__item-wrapper">
+                <button class="tags__item" type="button">Self</button>
+              </li>
+              <li class="tags__item-wrapper">
+                <button class="tags__item" type="button">Чувства и эмоции</button>
+              </li>
+              <li class="tags__item-wrapper">
+                <button class="tags__item" type="button">Тревога</button>
+              </li>
+              <li class="tags__item-wrapper">
+                <button class="tags__item" type="button">Упражнения</button>
+              </li>
+              <li class="tags__item-wrapper">
+                <button class="tags__item" type="button">Психология питания</button>
+              </li>
+              <li class="tags__item-wrapper">
+                <button class="tags__item" type="button">Насилие</button>
+              </li>
+              <li class="tags__item-wrapper">
+                <button class="tags__item" type="button">Личное здоровье</button>
+              </li>
+            </ul>
+          </nav>
+
+          <ul class="articles__grid">
+            <li class="articles__grid-item articles__grid-item--large">
+              <article class="article-card article-card--large">
+                <a class="article-card__image-link" href="./article.html">
+                  <div class="article-card__image-wrapper">
+                    <img
+                      class="article-card__image"
+                      src="./png/blog_page/eggs_1st.png"
+                      alt="Человек закрывает лицо руками"
+                      width="684"
+                      height="280"
+                    >
+                    <div class="article-card__image-tags">
+                      <span class="article-card__image-tag">Самооценка и самопринятие</span>
+                      <span class="article-card__image-tag">Self</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="article-card__content">
+                  <h2 class="article-card__title">
+                    <a class="article-card__title-link" href="./article.html">
+                      Как не утонуть в тревоге и управлять своими страхами
+                    </a>
+                  </h2>
+                  <p class="article-card__author">Автор: <span>Таня Решетник</span></p>
+                  <p class="article-card__text">
+                    Рассказываем, как распознать тревогу, не бороться с ней, а научиться с ней обходиться
+                    и возвращать себе ощущение опоры...
+                  </p>
+                  <time class="article-card__date" datetime="2021-09-23">23.09.2021</time>
+                </div>
+              </article>
+            </li>
+
+            <li class="articles__grid-item articles__grid-item--large">
+              <article class="article-card article-card--large">
+                <a class="article-card__image-link" href="#">
+                  <div class="article-card__image-wrapper">
+                    <img
+                      class="article-card__image"
+                      src="./png/blog_page/run_2nd.png"
+                      alt="Люди бегут по дороге"
+                      width="684"
+                      height="280"
+                    >
+                    <div class="article-card__image-tags">
+                      <span class="article-card__image-tag">Самооценка и самопринятие</span>
+                      <span class="article-card__image-tag">Психология питания</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="article-card__content">
+                  <h2 class="article-card__title">
+                    <a class="article-card__title-link" href="#">
+                      Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики
+                    </a>
+                  </h2>
+                  <p class="article-card__author">Автор: <span>Лиза Файнтух</span></p>
+                  <p class="article-card__text">
+                    Изначально термин «эмоциональное выгорание» относился к профессиональной сфере
+                    и относился...
+                  </p>
+                  <time class="article-card__date" datetime="2021-08-21">21.08.2021</time>
+                </div>
+              </article>
+            </li>
+
+            <li class="articles__grid-item articles__grid-item--small">
+              <article class="article-card article-card--small">
+                <a class="article-card__image-link" href="#">
+                  <div class="article-card__image-wrapper">
+                    <img
+                      class="article-card__image"
+                      src="./png/blog_page/fall_in_bed_3.png"
+                      alt="Человек лежит на кровати"
+                      width="448"
+                      height="210"
+                    >
+                    <div class="article-card__image-tags">
+                      <span class="article-card__image-tag">Self</span>
+                      <span class="article-card__image-tag">Чувства и эмоции</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="article-card__content">
+                  <h2 class="article-card__title">
+                    <a class="article-card__title-link" href="#">
+                      Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики
+                    </a>
+                  </h2>
+                  <p class="article-card__author">Автор: <span>Лиза Файнтух</span></p>
+                  <p class="article-card__text">
+                    Изначально термин «эмоциональное выгорание» относился к профессиональной сфере
+                    и относился...
+                  </p>
+                  <time class="article-card__date" datetime="2021-08-21">21.08.2021</time>
+                </div>
+              </article>
+            </li>
+
+            <li class="articles__grid-item articles__grid-item--small">
+              <article class="article-card article-card--small">
+                <a class="article-card__image-link" href="#">
+                  <div class="article-card__image-wrapper">
+                    <img
+                      class="article-card__image"
+                      src="./png/blog_page/swim_4.png"
+                      alt="Женщина плавает в воде"
+                      width="448"
+                      height="210"
+                    >
+                    <div class="article-card__image-tags">
+                      <span class="article-card__image-tag">Тревога</span>
+                      <span class="article-card__image-tag">Упражнения</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="article-card__content">
+                  <h2 class="article-card__title">
+                    <a class="article-card__title-link" href="#">
+                      Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики
+                    </a>
+                  </h2>
+                  <p class="article-card__author">Автор: <span>Лиза Файнтух</span></p>
+                  <p class="article-card__text">
+                    Изначально термин «эмоциональное выгорание» относился к профессиональной сфере
+                    и относился...
+                  </p>
+                  <time class="article-card__date" datetime="2021-08-21">21.08.2021</time>
+                </div>
+              </article>
+            </li>
+
+            <li class="articles__grid-item articles__grid-item--small">
+              <article class="article-card article-card--small">
+                <a class="article-card__image-link" href="#">
+                  <div class="article-card__image-wrapper">
+                    <img
+                      class="article-card__image"
+                      src="./png/blog_page/angry_cube_5.png"
+                      alt="Человек сидит на полу, обхватив голову руками"
+                      width="448"
+                      height="210"
+                    >
+                    <div class="article-card__image-tags">
+                      <span class="article-card__image-tag">Self</span>
+                      <span class="article-card__image-tag">Личное здоровье</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="article-card__content">
+                  <h2 class="article-card__title">
+                    <a class="article-card__title-link" href="#">
+                      Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики
+                    </a>
+                  </h2>
+                  <p class="article-card__author">Автор: <span>Лиза Файнтух</span></p>
+                  <p class="article-card__text">
+                    Изначально термин «эмоциональное выгорание» относился к профессиональной сфере
+                    и относился...
+                  </p>
+                  <time class="article-card__date" datetime="2021-08-21">21.08.2021</time>
+                </div>
+              </article>
+            </li>
+
+            <li class="articles__grid-item articles__grid-item--small">
+              <article class="article-card article-card--small">
+                <a class="article-card__image-link" href="#">
+                  <div class="article-card__image-wrapper">
+                    <img
+                      class="article-card__image"
+                      src="./png/blog_page/notebook_table_6.png"
+                      alt="Человек работает за ноутбуком за столом"
+                      width="448"
+                      height="210"
+                    >
+                    <div class="article-card__image-tags">
+                      <span class="article-card__image-tag">Психология питания</span>
+                      <span class="article-card__image-tag">Насилие</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="article-card__content">
+                  <h2 class="article-card__title">
+                    <a class="article-card__title-link" href="#">
+                      Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики
+                    </a>
+                  </h2>
+                  <p class="article-card__author">Автор: <span>Лиза Файнтух</span></p>
+                  <p class="article-card__text">
+                    Изначально термин «эмоциональное выгорание» относился к профессиональной сфере
+                    и относился...
+                  </p>
+                  <time class="article-card__date" datetime="2021-08-21">21.08.2021</time>
+                </div>
+              </article>
+            </li>
+
+            <li class="articles__grid-item articles__grid-item--small">
+              <article class="article-card article-card--small">
+                <a class="article-card__image-link" href="#">
+                  <div class="article-card__image-wrapper">
+                    <img
+                      class="article-card__image"
+                      src="./png/blog_page/notebook_bed_7.png"
+                      alt="Человек с ноутбуком лежит на кровати"
+                      width="448"
+                      height="210"
+                    >
+                    <div class="article-card__image-tags">
+                      <span class="article-card__image-tag">Чувства и эмоции</span>
+                      <span class="article-card__image-tag">Тревога</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="article-card__content">
+                  <h2 class="article-card__title">
+                    <a class="article-card__title-link" href="#">
+                      Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики
+                    </a>
+                  </h2>
+                  <p class="article-card__author">Автор: <span>Лиза Файнтух</span></p>
+                  <p class="article-card__text">
+                    Изначально термин «эмоциональное выгорание» относился к профессиональной сфере
+                    и относился...
+                  </p>
+                  <time class="article-card__date" datetime="2021-08-21">21.08.2021</time>
+                </div>
+              </article>
+            </li>
+
+            <li class="articles__grid-item articles__grid-item--small">
+              <article class="article-card article-card--small">
+                <a class="article-card__image-link" href="#">
+                  <div class="article-card__image-wrapper">
+                    <img
+                      class="article-card__image"
+                      src="./png/blog_page/walking_people_8.png"
+                      alt="Люди идут по улице"
+                      width="448"
+                      height="210"
+                    >
+                    <div class="article-card__image-tags">
+                      <span class="article-card__image-tag">Упражнения</span>
+                      <span class="article-card__image-tag">Self</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="article-card__content">
+                  <h2 class="article-card__title">
+                    <a class="article-card__title-link" href="#">
+                      Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики
+                    </a>
+                  </h2>
+                  <p class="article-card__author">Автор: <span>Лиза Файнтух</span></p>
+                  <p class="article-card__text">
+                    Изначально термин «эмоциональное выгорание» относился к профессиональной сфере
+                    и относился...
+                  </p>
+                  <time class="article-card__date" datetime="2021-08-21">21.08.2021</time>
+                </div>
+              </article>
+            </li>
+          </ul>
+
+          <div class="articles__actions">
+            <button class="articles__more-button" type="button">Ещё</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__container container">
+        <div class="footer__top">
+          <nav class="footer__nav" aria-label="Основные разделы">
+            <ul class="footer__nav-list">
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">О нас</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Тарифы</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Для бизнеса</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Психологам</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">FAQ</a>
+              </li>
+            </ul>
+          </nav>
+
+          <nav class="footer__nav" aria-label="Материалы и контакты">
+            <ul class="footer__nav-list">
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Блог</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Вебинары</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Подкаст</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Сертификат</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Контакты</a>
+              </li>
+            </ul>
+          </nav>
+
+          <section class="footer__subscribe subscribe" aria-labelledby="subscribe-title">
+            <h2 class="subscribe__title" id="subscribe-title">
+              Одно письмо в неделю со свежими новостями и акциями
+            </h2>
+            <form class="subscribe__form" action="#" method="post">
+              <label class="visually-hidden" for="subscribe-email">Ваш e-mail</label>
+              <input
+                class="subscribe__input"
+                id="subscribe-email"
+                type="email"
+                name="email"
+                placeholder="Ваш e-mail"
+                required
+              >
+              <button class="subscribe__button" type="submit" aria-label="Подписаться на рассылку">
+                <img
+                  class="subscribe__button-icon"
+                  src="./assets/icons/icon-send.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                >
+              </button>
+            </form>
+            <p class="subscribe__legal">
+              Подписываясь, я соглашаюсь на обработку персональных данных в соответствии с
+              <a class="subscribe__legal-link" href="#">ФЗ РФ № 152-ФЗ «О персональных данных»</a>,
+              а также с <a class="subscribe__legal-link" href="#">Политикой конфиденциальности</a>
+            </p>
+          </section>
+
+          <div class="footer__contacts contacts">
+            <img
+              class="contacts__skolkovo"
+              src="./assets/icons/skolkovo.svg"
+              alt="Участник инновационного центра Сколково"
+              width="170"
+              height="52"
+            >
+            <ul class="socials__list">
+              <li class="socials__item">
+                <a class="socials__link" href="#" aria-label="ВКонтакте">
+                  <img
+                    class="socials__icon"
+                    src="./assets/icons/icon-vk.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  >
+                </a>
+              </li>
+              <li class="socials__item">
+                <a class="socials__link" href="#" aria-label="Telegram">
+                  <img
+                    class="socials__icon"
+                    src="./assets/icons/icon-telegram.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  >
+                </a>
+              </li>
+              <li class="socials__item">
+                <a class="socials__link" href="#" aria-label="Twitter">
+                  <img
+                    class="socials__icon"
+                    src="./assets/icons/icon-twitter.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  >
+                </a>
+              </li>
+              <li class="socials__item">
+                <a class="socials__link" href="#" aria-label="Дзен">
+                  <img
+                    class="socials__icon"
+                    src="./assets/icons/icon-dzen.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  >
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">©Youtalk, 2018 – 2022</p>
+          <nav class="footer__legal-nav" aria-label="Юридическая информация">
+            <ul class="footer__legal-list">
+              <li class="footer__legal-item">
+                <a class="footer__legal-link" href="#">Юридические документы</a>
+              </li>
+              <li class="footer__legal-item">
+                <a class="footer__legal-link" href="#">Способы оплаты</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/header.js"></script>
+  </body>
+</html>
